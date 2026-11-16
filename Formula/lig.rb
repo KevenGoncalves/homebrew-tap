@@ -1,28 +1,28 @@
 # Written by the release workflow of KevenGoncalves/lig (packaging/homebrew); edits here are replaced.
 class Lig < Formula
-  desc "Fig-style IDE autocomplete for your terminal (zsh, bash and fish)"
+  desc "IDE-style autocomplete for your terminal (zsh, bash and fish)"
   homepage "https://github.com/KevenGoncalves/lig"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/KevenGoncalves/lig/releases/download/v1.3.0/lig-1.3.0-x86_64-apple-darwin.tar.gz"
-      sha256 "a3c63a9e91b679e267718ed9aee424ebce2f575e06e8f732f0f5e29d043f508e"
+      url "https://github.com/KevenGoncalves/lig/releases/download/v1.4.0/lig-1.4.0-x86_64-apple-darwin.tar.gz"
+      sha256 "f9bc1f1dc68c96f9e69c4a6294cb34016d71b3516fd2c9ff0445555d949777a6"
     end
     on_arm do
-      url "https://github.com/KevenGoncalves/lig/releases/download/v1.3.0/lig-1.3.0-aarch64-apple-darwin.tar.gz"
-      sha256 "86558a1327fa46823f0b7291e9d1df896d234fdb368d6196fa941cb02df84bc4"
+      url "https://github.com/KevenGoncalves/lig/releases/download/v1.4.0/lig-1.4.0-aarch64-apple-darwin.tar.gz"
+      sha256 "1b4874031cc41deea5113aef7f0ebdda484238b62eb7472f20d7777bfcd0979c"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/KevenGoncalves/lig/releases/download/v1.3.0/lig-1.3.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "f929af7bb0a06275e3af3cd1b41aaaea3717555956af03dde3e445ddf4d6f079"
+      url "https://github.com/KevenGoncalves/lig/releases/download/v1.4.0/lig-1.4.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "99e2f2b3a8b39d766a016f15bfa94525c674aa019e44ec0b7161e5fdc0176243"
     end
     on_arm do
-      url "https://github.com/KevenGoncalves/lig/releases/download/v1.3.0/lig-1.3.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "f0ce4f86f7bb29dd84b7b09e6a3d40e07318318b368048235094c4337b4f800c"
+      url "https://github.com/KevenGoncalves/lig/releases/download/v1.4.0/lig-1.4.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "b9fab126070908daad1cfa56d95fd4e7b0ae5c851e28a6fda1db7cbfa5496014"
     end
   end
 
