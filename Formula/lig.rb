@@ -1,28 +1,28 @@
 # Written by the release workflow of KevenGoncalves/lig (packaging/homebrew); edits here are replaced.
 class Lig < Formula
-  desc "IDE-style autocomplete for your terminal (zsh, bash and fish)"
+  desc "IDE-style autocomplete for your terminal (zsh, bash, fish and nushell)"
   homepage "https://github.com/KevenGoncalves/lig"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/KevenGoncalves/lig/releases/download/v1.4.0/lig-1.4.0-x86_64-apple-darwin.tar.gz"
-      sha256 "f9bc1f1dc68c96f9e69c4a6294cb34016d71b3516fd2c9ff0445555d949777a6"
+      url "https://github.com/KevenGoncalves/lig/releases/download/v1.4.1/lig-1.4.1-x86_64-apple-darwin.tar.gz"
+      sha256 "a6ebcba75197ce9175047e53572e95fbb1d93ef29e3304978565d882843ff8ad"
     end
     on_arm do
-      url "https://github.com/KevenGoncalves/lig/releases/download/v1.4.0/lig-1.4.0-aarch64-apple-darwin.tar.gz"
-      sha256 "1b4874031cc41deea5113aef7f0ebdda484238b62eb7472f20d7777bfcd0979c"
+      url "https://github.com/KevenGoncalves/lig/releases/download/v1.4.1/lig-1.4.1-aarch64-apple-darwin.tar.gz"
+      sha256 "a261867c6be55bf7771b0126de42df7c86f5d0b68ff635de6887c5af9a6b0912"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/KevenGoncalves/lig/releases/download/v1.4.0/lig-1.4.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "99e2f2b3a8b39d766a016f15bfa94525c674aa019e44ec0b7161e5fdc0176243"
+      url "https://github.com/KevenGoncalves/lig/releases/download/v1.4.1/lig-1.4.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "34d673214fb7d5d8a7c397d2a30aa15ed906174d22054d225a467046f95a990a"
     end
     on_arm do
-      url "https://github.com/KevenGoncalves/lig/releases/download/v1.4.0/lig-1.4.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "b9fab126070908daad1cfa56d95fd4e7b0ae5c851e28a6fda1db7cbfa5496014"
+      url "https://github.com/KevenGoncalves/lig/releases/download/v1.4.1/lig-1.4.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "1b04244f829c430e028752f02badf69ce0ee6da078d7a36b9231baf22dd8b9b2"
     end
   end
 
@@ -32,7 +32,7 @@ class Lig < Formula
 
   def caveats
     <<~EOS
-      Run `lig install` to turn on the popup in your shell (zsh, bash or fish).
+      Run `lig install` to turn on the popup in your shell (zsh, bash, fish or nushell).
     EOS
   end
 
