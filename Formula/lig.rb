@@ -6,23 +6,23 @@ class Lig < Formula
 
   on_macos do
     on_intel do
-      url "https://github.com/KevenGoncalves/lig/releases/download/v1.4.7/lig-1.4.7-x86_64-apple-darwin.tar.gz"
-      sha256 "ba1f156d0c3a4d1fde5c4be4e153e09387cb80febc759e9a5dfe26756e2ed6b0"
+      url "https://github.com/KevenGoncalves/lig/releases/download/v1.4.8/lig-1.4.8-x86_64-apple-darwin.tar.gz"
+      sha256 "304431784e3b86abc2eb292c7c59aef53ece730ce8a85b8f8d0d682205676d91"
     end
     on_arm do
-      url "https://github.com/KevenGoncalves/lig/releases/download/v1.4.7/lig-1.4.7-aarch64-apple-darwin.tar.gz"
-      sha256 "27328d1319086ef15bd00dda20f16756b2975bb333d977843b45260d74821e58"
+      url "https://github.com/KevenGoncalves/lig/releases/download/v1.4.8/lig-1.4.8-aarch64-apple-darwin.tar.gz"
+      sha256 "1e5ddc6467e94e3d5b5e45b9b9e0c92085583a9d59fd59ac07fb4ed13341fdcd"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/KevenGoncalves/lig/releases/download/v1.4.7/lig-1.4.7-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "a0e05d8dc61b88f30a06f018d0b3b0af0059b1ea8dd5ee3f7291b00566a81ee8"
+      url "https://github.com/KevenGoncalves/lig/releases/download/v1.4.8/lig-1.4.8-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "ee435df54890cb8e364e7c3e8d8b49285ae47d8a753c22735274e7ad3e63f383"
     end
     on_arm do
-      url "https://github.com/KevenGoncalves/lig/releases/download/v1.4.7/lig-1.4.7-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "170fa261801cf535b419b85ced409772cebe9ceecfdc69b9bcf819ac9d7d8617"
+      url "https://github.com/KevenGoncalves/lig/releases/download/v1.4.8/lig-1.4.8-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "1351de67c8666b92c0d97dabab2d99974c126bf8799524f74089b8a230956f76"
     end
   end
 
